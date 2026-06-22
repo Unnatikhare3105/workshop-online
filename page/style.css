@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.95);
+    font-family: sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    /* 
+    padding: 20px => all side
+    padding 20px 10px => top and bottom 20px, left and right 10px
+    padding 20px 10px 30px => top 20px, left and right 10px, bottom 30px
+    padding 20px 10px 30px 40px => top 20px, right 10px, bottom 30px, left 40px
+    */
+    border-bottom: 1px solid grey;
+}
+
+.logo {
+    font-size: 15px;
+    font-weight: bold;
+    width: 60px;
+    /* border: 2px solid red; */
+}
+
+.logo span {
+    color: rgb(245, 116, 10);
+    font-size: 20px;
+}
+
+.nav-links {
+    width: 200px;
+    display: flex;
+    justify-content: space-around;
+    /* space-between, space-around space-evenly center bottom base start left right and soon  */
+    align-items: center;
+    /* border: 2px solid green; */
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: grey;
+    font-size: 12px;
+    /* border: 2px solid yellow; */
+}
+
+.nav-button button {
+    background-color: rgb(245, 116, 10);
+    padding: 10px 20px;
+    font-size: 13px;
+    color: white;
+    border-radius: 8px;
+    border: none;
+}
+
+section {
+    margin: 60px;
+    display: flex;
+}
+
+.left-div {
+    width: 45%;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    cursor: pointer;
+}
+
+.left-div .available {
+    color: rgb(245, 116, 10);
+    font-size: 12px;
+    text-transform: uppercase;
+
+}
+
+.left-div .available span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: rgb(245, 116, 10);
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.left-div h1 {
+    font-size: 38px;
+     line-height: 1.15;     /*  lines closer together */
+    font-weight: 800;      /*  image mein very bold */
+}
+
+.left-div h1 span {
+    font-size: 38px;
+    color: rgb(245, 116, 10);
+}
+
+.left-div p {
+    font-size: 13px;
+    color: grey;
+
+}
+
+.left-div .btn {
+    display: flex;
+    gap: 10px;
+}
+
+.left-div .btn button {
+    padding: 10px 20px;
+    font-size: 13px;
+     background-color: white;
+    color: black;
+    border: 1.5px solid #555;
+    border-radius: 7px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.left-div .btn .sop {
+    font-size: 13px;
+    border-bottom: 1px solid grey;
+    display: flex;
+    margin: 5px;
+    align-items: center;
+}
+
+.right-div {
+    width: 45%;
+    margin: 20px;
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.right-div .inner-rgt {
+    padding: 40px;
+    font-size: 13px;
+     border: 1px solid #333;
+    background-color: rgb(24, 24, 24);
+    border-radius: 10px;
+
+}
+
+.right-div .inner-rgt hr {
+     border: none;
+    border-top: 1px solid #333;
+    height: 0;
+}
+
+.right-div .inner-rgt .row {
+    padding: 12px;
+    display: flex;
+    margin-left: -10px;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+.right-div .inner-rgt .dot {
+    display: flex;
+    gap: 9px;
+    margin-bottom: 5px;
+}
+
+.right-div .inner-rgt .dot span:first-child {
+    border: 2px solid orange;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: orange;
+}
+
+.right-div .inner-rgt .dot span {
+    border: 2px solid grey;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: grey;
+}
+
+
+
+.right-div .inner-rgt .row span {
+    color: orange;
+    display: flex;
+    /* margin-right: -20px; */
+
+}
+
+/* 
+absolute relative
+image use
+image as background by css
+*/
